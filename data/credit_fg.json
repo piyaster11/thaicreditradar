@@ -1,7 +1,7 @@
 {
- "score": 24.2,
+ "score": 24.7,
  "band": "Extreme Fear",
- "updated": "2026-12-12T21:42+07:00",
+ "updated": "2026-12-13T20:15+07:00",
  "n_ok": 7,
  "n_total": 8,
  "components": [
@@ -82,9 +82,9 @@
    "id": "oil",
    "en": "Oil price pressure",
    "th": "แรงกดดันราคาน้ำมัน",
-   "value": 84.77,
+   "value": 83.04,
    "unit": "USD/bbl",
-   "score": 29.1,
+   "score": 33.1,
    "asof": "2026-12-11",
    "src": "https://finance.yahoo.com/quote/BZ%3DF/history/",
    "weight": 1.0,
