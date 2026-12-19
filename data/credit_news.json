@@ -1,26 +1,33 @@
 {
- "updated": "2026-12-18T05:09:04Z",
+ "updated": "2026-12-19T04:59:16Z",
  "items": [
+  {
+   "title": "ศูนย์วิจัยกสิกรไทยชี้ หนี้ครัวเรือนลด แต่มีสำรองเงินไม่ถึง 3 เดือน",
+   "source": "The Bangkok Insight",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CazdXOVpPbzI5XzZtYklZQjgxNGM2NHNSVk5QS1hWcW9wME52OThOaG1odWczSWRRNmlxLVpxLTFDTzd4YkZKX0JwNXNEcmZ0X2tFcmdSY2ZINVpHN3FpdzRneGI?oc=5",
+   "utc": "2026-12-18T12:26:39Z",
+   "tag": "NPL"
+  },
+  {
+   "title": "PEA ตอกย้ำความเชื่อมั่น ทริสเรทติ้งคงอันดับเครดิต AAA ต่อเนื่องปีที่ 9",
+   "source": "สวพ.FM91",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxRTBWTk5aMDIxbFJuSkVfUEhReGxXZ0VQNjFuc0pRb3ltaW1CRUtOZjhKV1Z0dUJaclU5UzlPREZQUGFSMkl3bFM3cnFqNWdlbmFz?oc=5",
+   "utc": "2026-12-18T07:41:45Z",
+   "tag": "RATING"
+  },
+  {
+   "title": "หนี้ครัวเรือนปี 70 ลดเหลือ 81-83% แต่ลูกหนี้ยังเปราะบาง เงินสำรองไม่เกิน 3 เดือน",
+   "source": "TNN",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DSGxESzFqeGRyeFVWblh5WTI2QTAwdlY0ZlpRRE1sTG1nTXdfUGZTanNEUWZLUFZ3emJUV2NDLTNaUV9OWG5MT2g4SElJTVZ5NDZveWF2Q1huSjFiS0F0QmV2Yw?oc=5",
+   "utc": "2026-12-18T05:33:16Z",
+   "tag": "NPL"
+  },
   {
    "title": "‘หุ้นกู้อสังหาฯ’ ปี70 เปราะบาง จับตากลุ่มไฮยีลด์เสี่ยงโดมิโน",
    "source": "bangkokbiznews",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hVUJEUWlXSGRvLWdVUGxhWkNfNlVTbGJFYXNUUVk3bWRyUUd3MjJud2NfUlZjSDlycXRUVElpRGR2bVlfMllpQlFheWhRbmEtbDNWQVBWT1NmbHVCSTZVRzh3Z1ptdWMw?oc=5",
    "utc": "2026-12-18T03:24:00Z",
    "tag": "BONDS"
-  },
-  {
-   "title": "‘ช ทวี’ ถูกฟ้องล้มละลาย มูลหนี้ 26.8 ล้านบาท ย้อนรอยผู้ผลิตตัวถังรถจากขอนแก่น สู่แผนกู้วิกฤตด้วย AI Data Center",
-   "source": "thestandard.co",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlNGNzUW5wMVpqVV9xTFFzU1pWS0xJNnlqUDRXZFVPOWFaNTZWOTB1bVVKNUFKMUFWUTI3QW9DYjI3RWJlbUZPbFRoUG04MGtsZURYdGJxb2hxNFJLNkRWTFRrTlFKeS1hazhlTGR3Njc2SnhsczhhTldzN2w?oc=5",
-   "utc": "2026-12-18T01:21:35Z",
-   "tag": "DEFAULT"
-  },
-  {
-   "title": "CIMB THAI รับสัญญาณบวกจากฟิทช์ ปรับแนวโน้มอันดับเครดิตเป็น Positive",
-   "source": "Thaipost.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfUUlKQ0lkUi1lcFpmS19GamdWWExQXzhZYUEzX1FWeUIyZzVjLUVwTEtUanF0RFdVeVRycloteC00NWJPSUpfd0JQS0R1elhDLWNrcFpDNUsxQQ?oc=5",
-   "utc": "2026-12-17T03:09:36Z",
-   "tag": "RATING"
   },
   {
    "title": "หุ้นกู้อสังหาฯเสี่ยงยืดหนี้เพิ่ม จับตาปี‘70 ครบดีล 1.34 แสนล้าน",
@@ -44,13 +51,6 @@
    "tag": "RATING"
   },
   {
-   "title": "True เปิดทางเลือกลงทุนรับปีใหม่ 2570 เตรียมเสนอขายหุ้นกู้อายุ 5 – 10 ปี อัตราดอกเบี้ยคงที่ [ 2.25 – 3.00 ]% ต่อปี จ่ายดอกเบี้ยทุก 6 เดือน รับผลตอบแทนสม่ำเสมอ อันดับเครดิตองค์กรและหุ้นกู้ชุดใหม่ “A+” แนวโน้มเครดิตองค์กร “บวก” คาดเปิดจองซื้อ 25 - 27 มกราคม 2570 - มิติหุ้น | ชี้ชัด",
-   "source": "มิติหุ้น",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EV1V4ZGt3SFk5SlpjUGk0a00zOGt4ck9mMlRRc0cwdG1QYlJ2TENKclVUR3Rqd3NRczdJMkFrLW1ibGM3ZHVIUXdCcG16WmtUMGJuUDNR?oc=5",
-   "utc": "2026-12-14T06:18:30Z",
-   "tag": "RATING"
-  },
-  {
    "title": "TRUE เตรียมขายหุ้นกู้ 3 ชุด อายุ 5-10 ปี ดอกเบี้ยสูงสุด 3.00% เปิดจอง 25-27 ม.ค.70 | ข่าวหุ้นธุรกิจ",
    "source": "LINE TODAY",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWRtaHJpeS1jYUk4dkc4a0pjR0ZOb2RmY0JFdzlLczFpajY1U2JPT0d3RG5vNUFYeGRXTVZ0LVRFN0Q1c3BXbnd0bWoxaE5YZFQ3bzhEWEljS1l5UkZHZWRfQlNQYXcxZzA0dHNzM0w5eEtaa1VDbk9pelc0cjZTWg?oc=5",
@@ -59,38 +59,17 @@
   },
   {
    "title": "\"ทรู\" เตรียมขายหุ้นกู้ 3 ชุด ดอกเบี้ยสูงสุด 3% คาดเปิดจอง 25-27 ม.ค. 2570",
-   "source": "thansettakij",
+   "source": "Thansettakij",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zb3B1anN3SFNqU2xMREVzWGtyblNvZHU5VkM5czUxTXJTcFl6UjZGTndWbGVfa0NLbzVVWGZEcllIRmtMXzRldmlMX2xzbUdnUGtYZUJZOUlBVVdRQk9oZDAtODJLUQ?oc=5",
    "utc": "2026-12-14T04:11:00Z",
    "tag": "BONDS"
   },
   {
-   "title": "ธ.กรุงไทย คาดจีดีพีปี 70 โต 2.6-2.7% ชูกลยุทธ์ 3 แกน ดัน 5 เครื่องยนต์ เร่งฟื้นหนี้เสีย ตั้งเป้า ROE 10%++",
-   "source": "Matichon Online",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BYVZ0RTBGbGVUS0cxVTFZRXVZc09tNm1VeW80QlRKZVFRQWlLNnlIOC1VV3FZOHR3MVl2bWFmV0t6WXdDYUYzR2YyUmg3WGt2d2ZobDloRXA2VkE?oc=5",
-   "utc": "2026-12-11T17:38:34Z",
-   "tag": "NPL"
-  },
-  {
-   "title": "กรุงไทย กางยุทธศาสตร์ปี 70 ใช้ AI หนุนธุรกิจ ตั้ง ANANT ลุยบริหารหนี้เสีย",
-   "source": "Thansettakij",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RLVFRQXpIbERIVG81Vk9qSGF2clFGcTFOaUhnU1ZmT2pVanpuMXltYVJ0RGcxNEJXU1dEd190TFVpRVNuMjQwdTlZTTF2ck1QSEp0Yjdn?oc=5",
-   "utc": "2026-12-11T10:35:00Z",
-   "tag": "NPL"
-  },
-  {
-   "title": "AGE เตรียมขายหุ้นกู้ 200 ล้านบาท ชูดอกเบี้ยสูงสุด 6.60% เปิดจอง 12-14 ม.ค.70",
-   "source": "ข่าวหุ้นธุรกิจออนไลน์",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yY2Z6WUdZRUswck0tdUxJR3JuSTY4ZmRNSWhuMHcxTW53d0djamtXM25lMDhrdDdaUUJuQjFjUmk3RXFIN2IxQXpYNA?oc=5",
-   "utc": "2026-12-11T05:31:51Z",
-   "tag": "BONDS"
-  },
-  {
-   "title": "Vista Land อสังหาฯ ยักษ์ใหญ่ฟิลิปปินส์ จ่อผิดนัดชำระหนี้ 2.4 พันล้านดอลลาร์ เสี่ยงถูกหั่นเครดิต",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rRTFzMnI0aEM0RnU0Q1IxdzZwb1dzdl9ZVmtTOExlQzljamxIRTN6cTFramQxVXNUVWxZT0FwRlozQS1ITTdTaGxUNWhRWHllazFKVWln?oc=5",
-   "utc": "2026-12-11T05:06:11Z",
-   "tag": "DEFAULT"
+   "title": "‘หนี้ครัวเรือน’ ปัญหาหลักปี 2570",
+   "source": "ประชาชาติธุรกิจ",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2VkREVE5YS2hCM3dRNmwxMnFWSERsU2k0MklYU1c0bzNTd195eHA1Q2xIazl3MGVVQkN1R2dUcVNseTFSMHdlOXpxVkhEUlVwekU3eUFkbDVuYWc?oc=5",
+   "utc": "2026-12-19T04:55:26Z",
+   "tag": "HH DEBT"
   },
   {
    "title": "หนี้ครัวเรือนไทยลดตาม GDP แต่แรงกดดันสภาพคล่องยังสูง",
@@ -105,6 +84,27 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1lhTmZoOWdiOVVadDhWXzJQa1lxMHExX0VHRmFDbDhqaEJxeF9RUEZ4bFhTWWgwcmR3aC1vM3JoMF9TNFgxV1FKNFFnMi1paDRiV2tXRUd3U214VHVwcE5zMDlEMl9NRTVEVHRFUzhfcXNFMm1sTDlaYVp5WW91aUtGdl9PdEplX0RIMXFBeWdVdVpBanEtR1BrZTF5a1dZcld4N01qNEowX00?oc=5",
    "utc": "2026-12-18T00:00:00Z",
    "tag": "BANKS"
+  },
+  {
+   "title": "หนี้ครัวเรือนไทยยังเปราะบาง กสิกรไทยชี้ 53% ลูกหนี้ขาดสภาพคล่อง",
+   "source": "Thansettakij",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pc25ObFI3Q0N6T0dCNXNzTGhrZG9GTEJLalh0T0hQR2dqRWtpMnJmUFB0clZ4LUxTcGhTYWw2RzhacXVjTzcyRTg5V21EVExrY1dDaVFnYU4?oc=5",
+   "utc": "2026-12-17T23:00:00Z",
+   "tag": "HH DEBT"
+  },
+  {
+   "title": "Bank of Thailand launches SME Credit Portal to improve access to business loans",
+   "source": "Pattaya Mail",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVVRxVEtBcWVocXBYejJOVVJ5UGhNUzNnMlhjODRnM2V4ZzZSak16eEhWcHFYUk96VFQ2Y2ZlSnMySGE0c3ZFM3VkQ3lZN3FISFZGc1RKeWlVY3J3SXRnWEZhUWxTSmFlYk5SNUhFTno4MURaSDg4Zk1JelltWTNpdU9ocFZjSVFrZHozbW9CMFhha2oxWDAyRy1IQXUxS21UdnV3bnBqYVBSbUlIVl9pZEhTclJFOUVJeTMxWUh5ekg2VjBSQnB1b1V3?oc=5",
+   "utc": "2026-12-17T19:07:40Z",
+   "tag": "BOT"
+  },
+  {
+   "title": "ศูนย์วิจัยกสิกรไทย คาดหนี้ครัวเรือนปี 70 ลดเหลือ 81-83% ของจีดีพี",
+   "source": "ไทยแทบลอยด์",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vTzB3TXVpY1VEeWRSQ1l1Um1sRURKRC14SnJFMEdzRUctU0RaV2x4SzROUEk3X1dUYzFZMUJBNGVsWW1oWW1lbmZjenJFTUwz?oc=5",
+   "utc": "2026-12-17T10:48:09Z",
+   "tag": "HH DEBT"
   }
  ]
 }
